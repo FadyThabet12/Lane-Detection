@@ -100,4 +100,4 @@ X. Pan, J. Shi, P. Luo, X. Wang, X. Tang. *Spatial As Deep: Spatial CNN for Traf
 
 ## Author
 
-[Your name]
+[Fady Thabet]
